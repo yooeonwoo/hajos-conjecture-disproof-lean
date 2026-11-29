@@ -1,11 +1,13 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem": "HajosConjecture.hajos_conjecture",
+  "theorem_names": [
+    "HajosConjecture.hajos_conjecture"
+  ],
   "permitted_axioms": [
     "propext",
-    "Classical.choice",
-    "Quot.sound"
+    "Quot.sound",
+    "Classical.choice"
   ],
   "enable_nanoda": true
 }
